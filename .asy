@@ -1,0 +1,22 @@
+Version 0
+SymbolType BLOCK
+LINE Normal -32 -32 -32 32 2
+LINE Normal -32 32 32 0 2
+LINE Normal 32 0 -32 -32 2
+LINE Normal 16 -8 16 -32 2
+LINE Normal 16 8 16 32 2
+PIN -32 -16 LEFT 2
+PINATTR PinName IN+
+PINATTR SpiceOrder 1
+PIN -32 16 LEFT 2
+PINATTR PinName IN-
+PINATTR SpiceOrder 2
+PIN 16 -32 LEFT 2
+PINATTR PinName V+
+PINATTR SpiceOrder 3
+PIN 16 32 LEFT 2
+PINATTR PinName V-
+PINATTR SpiceOrder 4
+PIN 32 0 LEFT 2
+PINATTR PinName OUT
+PINATTR SpiceOrder 5
